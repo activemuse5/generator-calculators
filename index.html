@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="en"><head>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-ZJWC6DHDZ5');</script>
+<meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="author" content="Janmesh Kumar"><meta name="color-scheme" content="light" />
+<link rel="icon" href="/favicon.png" />
+<title>Generator Size &amp; Runtime Calculators — Watts, Fuel, Propane (Free)</title>
+<meta name="description" content="Free generator calculators: size by running and starting watts, kW/kVA/amps, fuel runtime and cost per day, 20 lb propane tank runtime, altitude derating, cost per kWh." />
+<link rel="canonical" href="https://activemuse5.github.io/generator-calculators/" />
+<meta property="og:type" content="website" /><meta property="og:title" content="Generator Size &amp; Runtime Calculators — Watts, Fuel, Propane (Free)" />
+<meta property="og:description" content="Free generator calculators: sizing by running/starting watts, kW/kVA/amps, fuel runtime and daily cost, propane tank runtime, altitude derating and cost per kWh." />
+<meta property="og:url" content="https://activemuse5.github.io/generator-calculators/" /><meta name="twitter:card" content="summary" />
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Generator Sizing & Runtime Calculators",
+      "url": "https://activemuse5.github.io/generator-calculators/",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "description": "Free generator calculators: size by running and starting watts, kW/kVA/amps converter, fuel runtime and cost, propane tank runtime, altitude and fuel derating, cost per kWh."
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What size generator do I need for a fridge, lights, furnace blower, sump pump and TV?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Add the running watts first: refrigerator 700 W, lights 300 W, furnace blower 800 W, sump pump 800 W and TV/router 200 W total 2,800 W running. Then add only the single largest starting surge on top — the refrigerator needs 2,200 W to start, an extra 1,500 W — giving a 4,300 W peak. With 20% headroom you want a generator rated at least 3,360 W running and 4,300 W starting, so a unit around 3,500–4,500 running watts fits this load list. Tool 1 lets you edit every load."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between running watts and starting watts?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Running watts are what an appliance draws continuously once it is going. Starting (surge) watts are the brief extra draw when a motor starts — a refrigerator that runs at 700 W can need 2,200 W for a moment, and a sump pump running at 800 W can need 2,000 W. Because motors rarely all start in the same second, standard sizing adds only the largest single surge to the total running load: 2,800 W running + 1,500 W largest extra = 4,300 W peak in Tool 1's default example."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long will a generator run on a 6.6-gallon tank?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Runtime is tank size divided by fuel burn: 6.6 gallons ÷ 0.9 gallons per hour = 7.33 hours. Running around the clock at that burn uses 21.60 gallons a day, which costs $77.76 a day at $3.60 per gallon ($3.24 per hour). Real burn depends on load — most portable generators burn far less at half load than at full load — so use the burn rate from your manual for your expected load in Tool 3."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does a 20 lb propane tank run a generator?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Propane weighs about 4.24 lb per gallon, so a full 20 lb cylinder holds 20 ÷ 4.24 = 4.72 gallons. At a burn of 0.55 gallons per hour that is 4.72 ÷ 0.55 = 8.58 hours. Watch out: many exchange tanks are filled to only 15 lb net, which is 3.54 gallons and about 6.43 hours at the same burn. Tool 4 converts any tank weight to gallons and runtime."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between kW and kVA on a generator?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "kW is real power actually delivered; kVA is apparent power, and kVA = kW ÷ power factor. Most portable generators are rated at a power factor of 0.8, so a 7.5 kW machine is a 9.38 kVA machine (7.5 ÷ 0.8). Current follows amps = watts ÷ (volts × power factor): 7,500 W at 240 V and PF 0.8 is 39.06 A. Tool 2 converts between kW, kVA and amps."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much power does a generator lose at altitude or on propane?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A naturally aspirated engine loses roughly 3.5% of its power per 1,000 ft of altitude, and portable tri-fuel units typically make about 10% less on propane and 20% less on natural gas than on gasoline. A 7,500 W generator at 5,000 ft on propane therefore delivers about 7,500 × (1 − 0.175) × 0.90 = 5,569 W — a 25.8% loss. Tool 5 applies both deratings together."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does generator electricity cost per kWh?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Divide fuel cost per hour by the load in kW. Burning 0.9 gallons of gasoline per hour at $3.60 per gallon costs $3.24 per hour; supplying a 4.5 kW load that is $3.24 ÷ 4.5 = $0.72 per kWh. On propane the same energy needs about 1.18 gallons per hour (gasoline holds 120,214 BTU per gallon versus propane's 91,452 BTU, per the EIA), costing about $0.84 per kWh at $3.20 per gallon. Both are several times typical grid prices, which is why generators suit outages rather than everyday power. Tool 6 works it out."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are these generator figures exact, and how do I run one safely?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No — these are planning estimates from published sizing rules, fuel energy figures and derating rules of thumb; your manual's ratings and burn rates win over any estimate here. For safety: always run a portable generator outdoors, at least 20 feet from the house with exhaust pointing away from windows and doors — never in a garage, because carbon monoxide kills silently. Never backfeed a house panel through a dryer outlet; use a transfer switch or interlock installed by a licensed electrician."
+          }
+        }
+      ]
+    }
+  ]
+}</script>
+<style>
+  :root{
+    --bg:#f8fafc; --card:#ffffff; --ink:#0f172a; --muted:#475569; --line:#e2e8f0;
+    --accent:#b45309; --accent-dark:#92400e;
+    --tint:#fffbeb; --tint-line:#fde68a; --stat:#ffffff;
+    --radius:14px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:auto}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    line-height:1.55;font-size:16px;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+  button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]){min-height:2.25rem}
+  a{color:var(--accent)}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+  nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+  .brand{font-weight:800;font-size:1.05rem;color:var(--ink);text-decoration:none;margin-right:auto;display:flex;align-items:center;gap:8px}
+  .brand svg{flex:none}
+  nav a.nl{color:var(--muted);text-decoration:none;font-size:.92rem;font-weight:600;padding:8px 10px;border-radius:8px}
+  nav a.nl:hover{color:var(--accent);background:var(--tint)}
+  header.hero{padding:34px 0 8px}
+  header.hero h1{font-size:2rem;line-height:1.15;margin:0 0 10px;letter-spacing:-.02em}
+  header.hero p{color:var(--muted);max-width:72ch;margin:0 0 12px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+  .chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:.85rem;font-weight:600;color:var(--muted)}
+  .chip b{color:var(--accent-dark)}
+  .start{margin:14px 0 0;font-size:1rem}
+  .start a{font-weight:700}
+  section{padding:26px 0 6px;scroll-margin-top:84px}
+  #top{scroll-margin-top:84px}
+  h2.sec{font-size:1.45rem;margin:0 0 6px;letter-spacing:-.01em}
+  p.secsub{color:var(--muted);margin:0 0 18px;max-width:75ch}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .tool{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:0 1px 2px rgba(15,23,42,.04);scroll-margin-top:84px}
+  .tool.wide{grid-column:1 / -1}
+  .tool-head{display:flex;gap:12px;align-items:flex-start;margin-bottom:14px}
+  .icon{flex:none;width:44px;height:44px;border-radius:10px;background:var(--tint);border:1px solid var(--tint-line);display:flex;align-items:center;justify-content:center}
+  .tool-head h3{margin:0;font-size:1.12rem;line-height:1.25}
+  .tool-head p{margin:2px 0 0;color:var(--muted);font-size:.9rem}
+  .fields{display:grid;grid-template-columns:1fr 1fr;gap:10px 12px}
+  .fields.three{grid-template-columns:1fr 1fr 1fr}
+  .field label{display:block;font-size:.82rem;font-weight:700;color:var(--muted);margin-bottom:4px}
+  .field input,.field select{width:100%;padding:9px 10px;border:1px solid var(--line);border-radius:9px;font-size:1rem;background:#fff;color:var(--ink)}
+  .field input:focus,.field select:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:var(--accent)}
+  .field.full{grid-column:1 / -1}
+  .loads{margin-bottom:14px}
+  .loadrow{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr);gap:8px;align-items:end;margin-bottom:8px}
+  .loadrow .field{min-width:0}
+  .loadrow .field input{min-width:0;padding:9px 6px}
+  .loadrow .field label{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .loadrow .lname{font-weight:700;font-size:.95rem;padding-bottom:10px}
+  .loadhead{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr);gap:8px;font-size:.78rem;font-weight:700;color:var(--muted);margin-bottom:4px}
+  .result{margin-top:16px;background:var(--tint);border:1px solid var(--tint-line);border-radius:12px;padding:16px}
+  .result .big-label{font-size:.8rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--accent)}
+  .result .big{font-size:2.1rem;font-weight:800;line-height:1.1;color:var(--accent-dark);margin:2px 0 12px}
+  .result .big small{font-size:1rem;font-weight:700;color:var(--muted)}
+  .stats{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .stats.four{grid-template-columns:repeat(4,1fr)}
+  .stat{background:var(--stat);border:1px solid var(--tint-line);border-radius:9px;padding:8px 10px}
+  .stat .v{font-size:1.08rem;font-weight:800}
+  .stat .k{font-size:.76rem;color:var(--muted);font-weight:600}
+  .formula{margin:12px 0 0;font-size:.85rem;color:var(--muted)}
+  .formula code{background:#fff;border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-size:.82rem;color:var(--ink)}
+  .guide{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;margin-bottom:16px}
+  .guide h3{margin:0 0 8px;font-size:1.2rem}
+  .guide p{color:var(--muted);margin:0 0 10px}
+  .guide p:last-child{margin-bottom:0}
+  .worked{background:var(--tint);border:1px solid var(--tint-line);border-radius:10px;padding:12px 14px;color:var(--ink);font-size:.95rem}
+  .worked b{color:var(--accent-dark)}
+  .warn{background:#fef2f2;border:1px solid #fecaca;border-radius:10px;padding:12px 14px;color:#7f1d1d;font-size:.95rem}
+  .cta{margin-top:12px}
+  .cta a{font-weight:700}
+  details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:10px}
+  details summary{cursor:pointer;font-weight:700;padding:14px 16px;list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:center}
+  details summary::-webkit-details-marker{display:none}
+  details summary::after{content:"+";font-size:1.3rem;color:var(--accent);font-weight:800;flex:none}
+  details[open ] summary::after{content:"–"}
+  details .ans{padding:0 16px 16px;color:var(--muted)}
+  .links{display:flex;flex-wrap:wrap;gap:10px}
+  .links a{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px;text-decoration:none;font-weight:600;font-size:.93rem;min-height:2.25rem;display:inline-flex;align-items:center}
+  .links a:hover{border-color:var(--accent);background:var(--tint)}
+  .trust{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .trust .box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+  .trust h3{margin:0 0 8px;font-size:1.05rem}
+  .trust p{margin:0 0 10px;color:var(--muted);font-size:.93rem}
+  .trust p:last-child{margin-bottom:0}
+  table.ref{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:.93rem}
+  .ref-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  table.ref th,table.ref td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left}
+  table.ref th{background:var(--tint);color:var(--accent-dark)}
+  table.ref tr:last-child td{border-bottom:0}
+  footer{margin-top:34px;border-top:1px solid var(--line);background:#fff;padding:22px 0 30px}
+  footer p{margin:0 0 6px;color:var(--muted);font-size:.9rem}
+  footer p strong{color:var(--ink)}
+  @media (max-width:760px){
+    .grid,.trust{grid-template-columns:1fr}
+    .tool.wide{grid-column:auto}
+    .stats.four{grid-template-columns:1fr 1fr}
+    .fields.three{grid-template-columns:1fr}
+    .tool{padding:16px}
+    table.ref{font-size:.8rem}
+    table.ref th,table.ref td{padding:7px 6px}
+    header.hero h1{font-size:1.6rem}
+    .result .big{font-size:1.8rem}
+    nav a.nl{padding:8px 6px;font-size:.86rem}
+  }
+  @media print{
+    nav,.chips,.start,.links{display:none}
+    body{background:#fff;color:#000}
+    .tool,.guide,details,.trust .box{break-inside:avoid;box-shadow:none}
+    .result,.worked{background:#fff}
+    a{color:#000;text-decoration:none}
+  }
+</style><script>var _ld=0;function _load3p(){if(_ld)return;_ld=1;setTimeout(function(){var a=document.createElement('script');a.async=true;a.src='https://www.googletagmanager.com/gtag/js?id=G-ZJWC6DHDZ5';document.head.appendChild(a);var b=document.createElement('script');b.async=true;b.crossOrigin='anonymous';b.src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4967536462781212';document.head.appendChild(b);},300);}addEventListener('scroll',_load3p,{passive:true,once:true});addEventListener('touchstart',_load3p,{passive:true,once:true});addEventListener('click',_load3p,{once:true});setTimeout(_load3p,6000);</script></head><body>
+<nav aria-label="Main"><div class="wrap"><a class="brand" href="#top"><svg class="am-logo" width="30" height="30" viewBox="0 0 48 48" role="img" aria-label="Active Muse logo" style="flex:none;vertical-align:middle;border-radius:7px"><rect width="48" height="48" rx="11" fill="#2563eb"/><rect x="11" y="7" width="26" height="34" rx="5" fill="#ffffff"/><rect x="15" y="11" width="18" height="7" rx="2" fill="#2563eb"/><circle cx="18" cy="24" r="2.4" fill="#1e293b"/><circle cx="24" cy="24" r="2.4" fill="#1e293b"/><circle cx="30" cy="24" r="2.4" fill="#1e293b"/><circle cx="18" cy="30.5" r="2.4" fill="#1e293b"/><circle cx="24" cy="30.5" r="2.4" fill="#1e293b"/><circle cx="30" cy="30.5" r="2.4" fill="#1e293b"/><circle cx="18" cy="37" r="2.4" fill="#1e293b"/><circle cx="24" cy="37" r="2.4" fill="#1e293b"/><circle cx="30" cy="37" r="2.4" fill="#2563eb"/></svg> Generator Calculators</a>
+<a class="nl" href="#tools">Calculators</a><a class="nl" href="#guides">Guides</a><a class="nl" href="#faq">FAQ</a><a class="nl" href="#about">About</a></div></nav>
+<div class="wrap" id="top"><header class="hero">
+<h1>Generator Sizing &amp; Runtime Calculators — Watts, Fuel &amp; Propane (Free)</h1>
+<p>Six free generator calculators: a generator size calculator from running and starting watts, a kW / kVA / amps converter with power factor, a fuel runtime and daily cost calculator, a propane tank runtime calculator from tank pounds, an altitude and fuel derating calculator, and a cost per kWh calculator comparing gasoline with propane. Everything runs in your browser and updates as you type.</p>
+<div class="chips"><span class="chip">Sizing: <b>running + largest surge</b></span><span class="chip">Headroom: <b>20%</b></span><span class="chip">Propane: <b>4.24 lb per gallon</b></span><span class="chip">Free · No sign-up · Runs in your browser</span></div>
+<p class="start">Start here: <a href="#t1">Tool 1 — Generator Size Calculator</a> — list what you want to power and get the running and starting ratings to shop for.</p>
+<p>Generator shopping is confusing because the big number on the box is usually starting watts, the load that matters most is running watts, and altitude or propane quietly shrink both. The rules are simple once stated: add every running load, add only the single largest motor-start surge on top, keep about 20% headroom, and divide tank size by burn rate for runtime. The six tools below apply those rules with the formula shown under each result. Results are planning estimates only, not electrical advice — check your appliance nameplates and generator manual, and use a licensed electrician for any house connection.</p>
+<p class="warn"><strong>Carbon monoxide safety:</strong> always run a portable generator outdoors, at least 20 feet from the house, with the exhaust pointing away from windows, doors and vents. Never run one in a garage, basement or enclosed porch — carbon monoxide is colourless and odourless and kills people every year after storms.</p>
+</header>
+<section id="tools"><h2 class="sec">The six generator calculators</h2>
+<p class="secsub">All six run entirely in your browser and recalculate as you type. Defaults are worked examples — replace them with your own loads, tank and fuel prices.</p>
+<div class="grid"><article class="tool wide" id="t1"><div class="tool-head"><div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#b45309" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8z"/></svg></div><div><h3>1. Generator Size Calculator</h3><p>Running + largest starting surge, with headroom</p></div></div>
+<div class="loads"><div class="loadhead"><span>Load</span><span>Running watts</span><span>Starting watts</span></div>
+<div class="loadrow"><span class="lname">Refrigerator</span><div class="field"><label for="t1-r1">Refrigerator running watts</label><input id="t1-r1" type="number" inputmode="decimal" min="0" step="any" value="700"></div><div class="field"><label for="t1-s1">Refrigerator starting watts</label><input id="t1-s1" type="number" inputmode="decimal" min="0" step="any" value="2200"></div></div>
+<div class="loadrow"><span class="lname">Lights</span><div class="field"><label for="t1-r2">Lights running watts</label><input id="t1-r2" type="number" inputmode="decimal" min="0" step="any" value="300"></div><div class="field"><label for="t1-s2">Lights starting watts</label><input id="t1-s2" type="number" inputmode="decimal" min="0" step="any" value="300"></div></div>
+<div class="loadrow"><span class="lname">Furnace blower</span><div class="field"><label for="t1-r3">Furnace blower running watts</label><input id="t1-r3" type="number" inputmode="decimal" min="0" step="any" value="800"></div><div class="field"><label for="t1-s3">Furnace blower starting watts</label><input id="t1-s3" type="number" inputmode="decimal" min="0" step="any" value="1600"></div></div>
+<div class="loadrow"><span class="lname">Sump pump</span><div class="field"><label for="t1-r4">Sump pump running watts</label><input id="t1-r4" type="number" inputmode="decimal" min="0" step="any" value="800"></div><div class="field"><label for="t1-s4">Sump pump starting watts</label><input id="t1-s4" type="number" inputmode="decimal" min="0" step="any" value="2000"></div></div>
+<div class="loadrow"><span class="lname">TV &amp; router</span><div class="field"><label for="t1-r5">TV and router running watts</label><input id="t1-r5" type="number" inputmode="decimal" min="0" step="any" value="200"></div><div class="field"><label for="t1-s5">TV and router starting watts</label><input id="t1-s5" type="number" inputmode="decimal" min="0" step="any" value="200"></div></div></div>
+<div class="fields"><div class="field"><label for="t1-head">Headroom (%)</label><input id="t1-head" type="number" inputmode="decimal" min="0" step="any" value="20"></div></div>
+<div class="result" aria-live="polite"><div class="big-label">Recommended running rating (at least)</div><div class="big" id="t1-big">3,360 <small>W</small></div><div class="stats four"><div class="stat"><div class="v" id="t1-run">2,800 W</div><div class="k">Total running watts</div></div><div class="stat"><div class="v" id="t1-peak">4,300 W</div><div class="k">Peak watts (running + largest surge)</div></div><div class="stat"><div class="v" id="t1-start">4,300 W</div><div class="k">Recommended starting rating (at least)</div></div><div class="stat"><div class="v" id="t1-surge">1,500 W</div><div class="k">Largest single surge extra</div></div></div></div>
+<p class="formula">Formula: <code>peak = total running + largest (starting − running) extra</code>; <code>recommended running = total running × (1 + headroom)</code>. Default: 700 + 300 + 800 + 800 + 200 = 2,800 W running; the refrigerator's 1,500 W surge extra makes a 4,300 W peak; × 1.20 headroom = 3,360 W running rating. Rename the loads in your head — the rows are just five editable slots.</p></article><article class="tool" id="t2"><div class="tool-head"><div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#b45309" stroke-width="2" stroke-linecap="round"><path d="M4 12h16M4 12l4-4M4 12l4 4M20 12l-4-4M20 12l-4 4"/></svg></div><div><h3>2. kW / kVA / Amps Converter</h3><p>Real vs apparent power and current</p></div></div>
+<div class="fields"><div class="field"><label for="t2-kw">Power (kW)</label><input id="t2-kw" type="number" inputmode="decimal" min="0" step="any" value="7.5"></div><div class="field"><label for="t2-pf">Power factor</label><input id="t2-pf" type="number" inputmode="decimal" min="0" step="any" value="0.8"></div><div class="field"><label for="t2-volts">Volts</label><input id="t2-volts" type="number" inputmode="decimal" min="0" step="any" value="240"></div></div>
+<div class="result" aria-live="polite"><div class="big-label">Apparent power</div><div class="big" id="t2-big">9.38 <small>kVA</small></div><div class="stats"><div class="stat"><div class="v" id="t2-amps">39.06 A</div><div class="k">Current at your volts &amp; PF</div></div><div class="stat"><div class="v" id="t2-watts">7,500 W</div><div class="k">Real power</div></div><div class="stat"><div class="v" id="t2-va">9,375 VA</div><div class="k">Apparent power</div></div><div class="stat"><div class="v" id="t2-amps1">31.25 A</div><div class="k">Current if PF were 1.0</div></div></div></div>
+<p class="formula">Formula: <code>kVA = kW ÷ PF</code>; <code>amps = watts ÷ (volts × PF)</code>. Default: 7.5 ÷ 0.8 = 9.38 kVA; 7,500 ÷ (240 × 0.8) = 39.06 A. Most portable generators are rated at PF 0.8.</p></article><article class="tool" id="t3"><div class="tool-head"><div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#b45309" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div><div><h3>3. Fuel Runtime &amp; Cost Calculator</h3><p>Hours per tank, gallons and dollars per day</p></div></div>
+<div class="fields"><div class="field"><label for="t3-tank">Tank size (gallons)</label><input id="t3-tank" type="number" inputmode="decimal" min="0" step="any" value="6.6"></div><div class="field"><label for="t3-burn">Fuel burn (gallons/hour)</label><input id="t3-burn" type="number" inputmode="decimal" min="0" step="any" value="0.9"></div><div class="field"><label for="t3-price">Fuel price ($/gallon)</label><input id="t3-price" type="number" inputmode="decimal" min="0" step="any" value="3.6"></div></div>
+<div class="result" aria-live="polite"><div class="big-label">Runtime per tank</div><div class="big" id="t3-big">7.33 <small>hours</small></div><div class="stats"><div class="stat"><div class="v" id="t3-galday">21.60 gal</div><div class="k">Fuel per 24 hours</div></div><div class="stat"><div class="v" id="t3-costday">$77.76</div><div class="k">Cost per 24 hours</div></div><div class="stat"><div class="v" id="t3-costhour">$3.24</div><div class="k">Cost per running hour</div></div><div class="stat"><div class="v" id="t3-refills">3.27</div><div class="k">Tanks per 24 hours</div></div></div></div>
+<p class="formula">Formula: <code>runtime = tank ÷ burn</code>; <code>cost/day = burn × 24 × price</code>. Default: 6.6 ÷ 0.9 = 7.33 hours; 0.9 × 24 = 21.60 gal/day costing $77.76 at $3.60/gal. Use the burn rate for your expected load from the manual — burn rises steeply with load.</p></article><article class="tool" id="t4"><div class="tool-head"><div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#b45309" stroke-width="2" stroke-linecap="round"><path d="M9 3h6M10 3v3a5 5 0 0 0-3 4.6V19a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2v-8.4A5 5 0 0 0 14 6V3"/></svg></div><div><h3>4. Propane Tank Runtime Calculator</h3><p>Tank pounds to gallons to hours</p></div></div>
+<div class="fields"><div class="field"><label for="t4-lb">Propane in tank (lb)</label><input id="t4-lb" type="number" inputmode="decimal" min="0" step="any" value="20"></div><div class="field"><label for="t4-burn">Propane burn (gallons/hour)</label><input id="t4-burn" type="number" inputmode="decimal" min="0" step="any" value="0.55"></div></div>
+<div class="result" aria-live="polite"><div class="big-label">Runtime on this tank</div><div class="big" id="t4-big">8.58 <small>hours</small></div><div class="stats"><div class="stat"><div class="v" id="t4-gal">4.72 gal</div><div class="k">Propane in gallons</div></div><div class="stat"><div class="v" id="t4-lbh">2.33 lb/h</div><div class="k">Burn in pounds per hour</div></div><div class="stat"><div class="v" id="t4-15">6.43 h</div><div class="k">Runtime if only 15 lb (typical exchange)</div></div><div class="stat"><div class="v" id="t4-tanks">2.80</div><div class="k">Tanks per 24 hours</div></div></div></div>
+<p class="formula">Formula: <code>gallons = lb ÷ 4.24</code>; <code>runtime = gallons ÷ burn</code>. Default: 20 ÷ 4.24 = 4.72 gal; 4.72 ÷ 0.55 = 8.58 hours. Note: exchange tanks are often filled to only 15 lb net, not 20 lb.</p></article><article class="tool" id="t5"><div class="tool-head"><div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#b45309" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20 10 6l4 7 3-4 4 11z"/></svg></div><div><h3>5. Altitude &amp; Fuel Derating Calculator</h3><p>What your generator really makes up high or on propane</p></div></div>
+<div class="fields"><div class="field"><label for="t5-rated">Rated watts (gasoline, sea level)</label><input id="t5-rated" type="number" inputmode="decimal" min="0" step="any" value="7500"></div><div class="field"><label for="t5-alt">Altitude (feet)</label><input id="t5-alt" type="number" inputmode="decimal" min="0" step="any" value="5000"></div><div class="field full"><label for="t5-fuel">Fuel</label><select id="t5-fuel"><option value="1">Gasoline (no fuel loss)</option><option value="0.9" selected>Propane (−10%)</option><option value="0.8">Natural gas (−20%)</option></select></div></div>
+<div class="result" aria-live="polite"><div class="big-label">Effective watts</div><div class="big" id="t5-big">5,569 <small>W</small></div><div class="stats"><div class="stat"><div class="v" id="t5-loss">25.8%</div><div class="k">Total power loss</div></div><div class="stat"><div class="v" id="t5-lost">1,931 W</div><div class="k">Watts lost</div></div><div class="stat"><div class="v" id="t5-altf">0.825</div><div class="k">Altitude factor</div></div><div class="stat"><div class="v" id="t5-fuelf">0.90</div><div class="k">Fuel factor</div></div></div></div>
+<p class="formula">Formula: <code>effective W = rated × (1 − 0.035 × altitude ÷ 1,000) × fuel factor</code>. Default: 7,500 × (1 − 0.175) × 0.90 = 5,569 W, a 25.8% loss. The 3.5% per 1,000 ft and −10%/−20% fuel figures are rules of thumb for portable units — your manual's derating table wins.</p></article><article class="tool" id="t6"><div class="tool-head"><div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#b45309" stroke-width="2" stroke-linecap="round"><path d="M12 3v18M7 7c0-2 10-2 10 1s-10 2-10 5 10 3 10 5-10 3-10 1"/></svg></div><div><h3>6. Cost per kWh Calculator</h3><p>Gasoline vs propane cost of generator electricity</p></div></div>
+<div class="fields"><div class="field"><label for="t6-load">Load (kW)</label><input id="t6-load" type="number" inputmode="decimal" min="0" step="any" value="4.5"></div><div class="field"><label for="t6-burn">Gasoline burn (gallons/hour)</label><input id="t6-burn" type="number" inputmode="decimal" min="0" step="any" value="0.9"></div><div class="field"><label for="t6-gprice">Gasoline price ($/gallon)</label><input id="t6-gprice" type="number" inputmode="decimal" min="0" step="any" value="3.6"></div><div class="field"><label for="t6-pprice">Propane price ($/gallon)</label><input id="t6-pprice" type="number" inputmode="decimal" min="0" step="any" value="3.2"></div></div>
+<div class="result" aria-live="polite"><div class="big-label">Gasoline cost per kWh</div><div class="big" id="t6-big">$0.72<small>/kWh</small></div><div class="stats"><div class="stat"><div class="v" id="t6-pburn">1.18 gal/h</div><div class="k">Equivalent propane burn</div></div><div class="stat"><div class="v" id="t6-pkwh">$0.84/kWh</div><div class="k">Propane cost per kWh</div></div><div class="stat"><div class="v" id="t6-ghour">$3.24</div><div class="k">Gasoline cost per hour</div></div><div class="stat"><div class="v" id="t6-phour">$3.79</div><div class="k">Propane cost per hour</div></div></div></div>
+<p class="formula">Formula: <code>$/kWh = burn × price ÷ load kW</code>. Propane burn is scaled by energy content — the EIA puts gasoline at 120,214 BTU/gal and propane at 91,452 BTU/gal, so propane gallons ≈ gasoline gallons × 120,214 ÷ 91,452 ≈ × 1.31. Default: 0.9 × $3.60 ÷ 4.5 = $0.72/kWh on gasoline; 1.18 gal/h of propane at $3.20 = $0.84/kWh.</p></article></div></section>
+<section id="guides"><h2 class="sec">Generator guides</h2><p class="secsub">The rules behind the calculators, with worked examples you can check against the tools.</p><article class="guide"><h3>Guide 1 — Running vs starting watts and the largest-surge rule</h3><p>Every appliance has two numbers. Running watts are the steady draw once it is going; starting (surge) watts are the brief spike when a motor kicks on — a refrigerator running at 700 W may need 2,200 W for a moment, a sump pump running at 800 W may need 2,000 W. Resistive and electronic loads — lights, a TV, a router — have little or no surge. The sizing mistake is adding every starting figure together, which assumes all motors start in the same second. Standard practice instead adds all the running watts, then adds only the single largest surge extra on top, then keeps about 20% headroom so the generator is not running flat-out for hours.</p><p class="worked">Worked example: refrigerator 700 W, lights 300 W, furnace blower 800 W, sump pump 800 W and TV/router 200 W total <b>2,800 W running</b>. The surge extras are 1,500 W (fridge), 0, 800 W (blower), 1,200 W (pump) and 0 — the largest is the fridge's 1,500 W, so peak demand is 2,800 + 1,500 = <b>4,300 W</b>. With 20% headroom, shop for at least <b>3,360 W running and 4,300 W starting</b> — in practice a 3,500–4,500 running-watt unit. That is <a href="#t1">Tool 1</a>'s default; edit the rows with your own nameplate figures. If a central air conditioner is on your list, size its draw first with the <a href="https://activemuse5.github.io/hvac-ac-calculators/">HVAC &amp; AC calculators</a> — AC starting surge is often the largest single load in the house.</p><p>Two cautions. First, the big number printed on a portable generator is usually starting watts; compare your running total against its smaller running rating. Second, connecting to house circuits needs a transfer switch or breaker interlock fitted by a licensed electrician — never backfeed through a dryer outlet, which can energise street lines and endanger line crews.</p></article><article class="guide"><h3>Guide 2 — How long will it run? Fuel planning for an outage</h3><p>Runtime is simply fuel divided by burn rate, but the burn rate is the slippery number: manufacturers quote it at a stated load (often 50% or 25%), and a generator working near full load can burn close to double its half-load figure. Always take the burn for the load you actually expect from the manual, then divide. Propane needs one extra step because tanks are sold by weight: propane weighs about 4.24 lb per gallon, so divide pounds by 4.24 to get gallons first.</p><p class="worked">Worked example: a 6.6-gallon gasoline tank at 0.9 gal/h runs 6.6 ÷ 0.9 = <b>7.33 hours</b> — roughly one night, but not a full day. Around the clock that is 21.60 gallons and <b>$77.76 a day</b> at $3.60/gal (<a href="#t3">Tool 3</a>). A full 20 lb propane cylinder holds 20 ÷ 4.24 = 4.72 gallons; at 0.55 gal/h that is <b>8.58 hours</b>, but a typical 15 lb exchange tank holds only 3.54 gallons and lasts about <b>6.43 hours</b> (<a href="#t4">Tool 4</a>). For a three-day outage running 12 hours a day at 0.9 gal/h you would need about 32 gallons of gasoline stored safely — plan storage and refuelling (engine off, cool, outdoors) before the storm, not during it.</p><p>Stretching fuel is mostly load management: run the generator in blocks to chill the fridge and charge batteries, then shut it down, rather than idling it all day for a router. For trip and refuelling costs, the <a href="https://activemuse5.github.io/fuel-cost-mileage-calculators/">fuel cost &amp; mileage calculators</a> price the drive to the gas station; for what the same appliances cost on grid power, see the <a href="https://activemuse5.github.io/electricity-energy-calculators/">electricity &amp; energy calculators</a>.</p></article><article class="guide"><h3>Guide 3 — Altitude, propane derating and cost per kWh vs the grid</h3><p>A generator's rating assumes sea-level air and, for tri-fuel portables, gasoline. Thin air starves the engine: a naturally aspirated unit loses roughly 3.5% of its power per 1,000 ft of altitude. Propane and natural gas carry less energy per intake charge than gasoline, so portable tri-fuel units typically make about 10% less power on propane and 20% less on natural gas. The losses multiply, they do not merely add.</p><p class="worked">Worked example: a 7,500 W generator at 5,000 ft on propane delivers 7,500 × (1 − 0.035 × 5) × 0.90 = 7,500 × 0.825 × 0.90 ≈ <b>5,569 W</b> — a 25.8% loss before you plug anything in (<a href="#t5">Tool 5</a>). Size with <a href="#t1">Tool 1</a> first, then check the derated figure still clears your peak. The same energy gap shows up in running cost: the EIA rates gasoline at 120,214 BTU/gal and propane at 91,452 BTU/gal, so propane takes about 1.31× the gallons for the same work. Burning 0.9 gal/h of gasoline at $3.60 to carry a 4.5 kW load costs $3.24/h, or <b>$0.72 per kWh</b>; the propane equivalent, 1.18 gal/h at $3.20, is <b>$0.84 per kWh</b> (<a href="#t6">Tool 6</a>).</p><p>Compare that with grid electricity at, say, $0.17/kWh: generator power costs roughly four to five times as much per unit, before maintenance and wear. That is fine for keeping food cold and a furnace blower turning through an outage, and a poor reason to run one daily. If heating is the main load, compare fuel options properly with the <a href="https://activemuse5.github.io/gas-heating-bill-calculators/">gas &amp; heating bill calculators</a>. All figures here are planning estimates, not electrical advice.</p></article></section>
+<section id="faq"><h2 class="sec">Frequently asked questions</h2><details><summary>What size generator do I need for a fridge, lights, furnace blower, sump pump and TV?</summary><div class="ans">Add the running watts first: refrigerator 700 W, lights 300 W, furnace blower 800 W, sump pump 800 W and TV/router 200 W total 2,800 W running. Then add only the single largest starting surge on top — the refrigerator needs 2,200 W to start, an extra 1,500 W — giving a 4,300 W peak. With 20% headroom you want a generator rated at least 3,360 W running and 4,300 W starting, so a unit around 3,500–4,500 running watts fits this load list. Tool 1 lets you edit every load.</div></details><details><summary>What is the difference between running watts and starting watts?</summary><div class="ans">Running watts are what an appliance draws continuously once it is going. Starting (surge) watts are the brief extra draw when a motor starts — a refrigerator that runs at 700 W can need 2,200 W for a moment, and a sump pump running at 800 W can need 2,000 W. Because motors rarely all start in the same second, standard sizing adds only the largest single surge to the total running load: 2,800 W running + 1,500 W largest extra = 4,300 W peak in Tool 1's default example.</div></details><details><summary>How long will a generator run on a 6.6-gallon tank?</summary><div class="ans">Runtime is tank size divided by fuel burn: 6.6 gallons ÷ 0.9 gallons per hour = 7.33 hours. Running around the clock at that burn uses 21.60 gallons a day, which costs $77.76 a day at $3.60 per gallon ($3.24 per hour). Real burn depends on load — most portable generators burn far less at half load than at full load — so use the burn rate from your manual for your expected load in Tool 3.</div></details><details><summary>How long does a 20 lb propane tank run a generator?</summary><div class="ans">Propane weighs about 4.24 lb per gallon, so a full 20 lb cylinder holds 20 ÷ 4.24 = 4.72 gallons. At a burn of 0.55 gallons per hour that is 4.72 ÷ 0.55 = 8.58 hours. Watch out: many exchange tanks are filled to only 15 lb net, which is 3.54 gallons and about 6.43 hours at the same burn. Tool 4 converts any tank weight to gallons and runtime.</div></details><details><summary>What is the difference between kW and kVA on a generator?</summary><div class="ans">kW is real power actually delivered; kVA is apparent power, and kVA = kW ÷ power factor. Most portable generators are rated at a power factor of 0.8, so a 7.5 kW machine is a 9.38 kVA machine (7.5 ÷ 0.8). Current follows amps = watts ÷ (volts × power factor): 7,500 W at 240 V and PF 0.8 is 39.06 A. Tool 2 converts between kW, kVA and amps.</div></details><details><summary>How much power does a generator lose at altitude or on propane?</summary><div class="ans">A naturally aspirated engine loses roughly 3.5% of its power per 1,000 ft of altitude, and portable tri-fuel units typically make about 10% less on propane and 20% less on natural gas than on gasoline. A 7,500 W generator at 5,000 ft on propane therefore delivers about 7,500 × (1 − 0.175) × 0.90 = 5,569 W — a 25.8% loss. Tool 5 applies both deratings together.</div></details><details><summary>How much does generator electricity cost per kWh?</summary><div class="ans">Divide fuel cost per hour by the load in kW. Burning 0.9 gallons of gasoline per hour at $3.60 per gallon costs $3.24 per hour; supplying a 4.5 kW load that is $3.24 ÷ 4.5 = $0.72 per kWh. On propane the same energy needs about 1.18 gallons per hour (gasoline holds 120,214 BTU per gallon versus propane's 91,452 BTU, per the EIA), costing about $0.84 per kWh at $3.20 per gallon. Both are several times typical grid prices, which is why generators suit outages rather than everyday power. Tool 6 works it out.</div></details><details><summary>Are these generator figures exact, and how do I run one safely?</summary><div class="ans">No — these are planning estimates from published sizing rules, fuel energy figures and derating rules of thumb; your manual's ratings and burn rates win over any estimate here. For safety: always run a portable generator outdoors, at least 20 feet from the house with exhaust pointing away from windows and doors — never in a garage, because carbon monoxide kills silently. Never backfeed a house panel through a dryer outlet; use a transfer switch or interlock installed by a licensed electrician.</div></details></section>
+<section><h2 class="sec">More free calculators</h2><p class="secsub">The rest of the Activemuse5 tools family — same deal: free, no sign-up, everything runs in your browser.</p>
+<div class="links">
+      <a href="https://activemuse5.github.io/">Activemuse5 Tools</a>
+      <a href="https://activemuse5.github.io/freelance-money-toolkit/">Freelance Money Toolkit</a>
+      <a href="https://activemuse5.github.io/home-diy-calculators/">Home DIY Calculators</a>
+      <a href="https://activemuse5.github.io/pet-care-calculators/">Pet Care Calculators</a>
+      <a href="https://activemuse5.github.io/freight-ltl-calculators/">Freight / LTL Calculators</a>
+      <a href="https://activemuse5.github.io/fitness-calculators/">Fitness Calculators</a>
+      <a href="https://activemuse5.github.io/gpa-grade-calculators/">GPA &amp; Grade Calculators</a>
+      <a href="https://activemuse5.github.io/date-time-calculators/">Date &amp; Time Calculators</a>
+      <a href="https://activemuse5.github.io/tip-bill-calculators/">Tip &amp; Bill Calculators</a>
+      <a href="https://activemuse5.github.io/roofing-calculators/">Roofing Calculators</a>
+      <a href="https://activemuse5.github.io/paycheck-calculators/">Paycheck Calculators</a>
+      <a href="https://activemuse5.github.io/electricity-energy-calculators/">Electricity &amp; Energy Calculators</a>
+      <a href="https://activemuse5.github.io/sales-tax-calculators/">Sales Tax Calculators</a>
+      <a href="https://activemuse5.github.io/pallet-calculators/">Pallet Calculators</a>
+      <a href="https://activemuse5.github.io/cbm-container-calculators/">CBM &amp; Container Calculators</a>
+      <a href="https://activemuse5.github.io/shipping-cost-transit-calculators/">Shipping Cost &amp; Transit Time Calculators</a>
+      <a href="https://activemuse5.github.io/water-usage-bill-calculators/">Water Usage &amp; Bill Calculators</a>
+      <a href="https://activemuse5.github.io/gas-heating-bill-calculators/">Gas &amp; Heating Bill Calculators</a>
+      <a href="https://activemuse5.github.io/fuel-cost-mileage-calculators/">Fuel Cost &amp; Mileage Calculators</a>
+      <a href="https://activemuse5.github.io/electrical-calculators/">Electrical Calculators</a>
+      <a href="https://activemuse5.github.io/time-card-calculators/">Time Card &amp; Work Hours Calculators</a>
+      <a href="https://activemuse5.github.io/hvac-ac-calculators/">HVAC &amp; AC Calculators</a>
+    </div></section>
+<section id="about"><h2 class="sec">About this site</h2><div class="trust">
+<div class="box"><h3>About</h3><p>Generator Calculators is part of the Activemuse5 free tools family. The calculators use published sizing rules and fuel figures — running watts plus the largest single starting surge with 20% headroom, kVA = kW ÷ power factor, propane at 4.24 lb per gallon, about 3.5% power loss per 1,000 ft of altitude, roughly −10% on propane and −20% on natural gas for portable tri-fuel units, and EIA fuel energy contents (gasoline 120,214 BTU/gal, propane 91,452 BTU/gal) — and show every formula so you can check the maths. Estimates only; confirm ratings and burn rates in your generator manual and use a licensed electrician for any house connection.</p><p><strong>Who maintains this page:</strong> These generator tools are written and kept up to date by <strong>Janmesh Kumar</strong>, an individual based in India, as part of <a href="https://activemuse5.github.io/">ActiveMuse Tools</a>. Before a sizing rule or fuel figure is used here it is checked against published guidance, and the formula is printed beside every result so you can verify the arithmetic yourself. If a figure looks wrong for your equipment, corrections are welcome at <a href="mailto:janmeshverma6@gmail.com">janmeshverma6@gmail.com</a>. More about the project: <a href="https://activemuse5.github.io/about/">About ActiveMuse Tools</a>.</p><p>Sources: <a href="https://www.eia.gov/energyexplained/units-and-calculators/british-thermal-units.php">US Energy Information Administration (EIA)</a> (fuel energy content in BTU per gallon), <a href="https://afdc.energy.gov/fuels/properties?fuels=GS%2CDS%2CLPG">Alternative Fuels Data Center</a> (fuel properties), and published generator sizing guidance using the running-watts-plus-largest-surge method with 20% headroom.</p><p>Last updated: 22 December 2026.</p></div>
+<div class="box"><h3>Privacy</h3><p>Your load and fuel figures never leave this page: every calculation happens in your own browser, and the numbers you enter are neither sent to us nor stored by this site. To understand overall visit patterns we use Google Analytics (GA4), which reports visits in aggregate. Google AdSense code is also present, so ads may appear; Google and its partners may use cookies to serve and personalise those ads based on visits to this and other websites. You can adjust ad personalisation in <a href="https://adssettings.google.com">Google Ads Settings</a> or opt out of some third-party vendors at <a href="https://optout.aboutads.info">aboutads.info</a>. Full details are in the <a href="https://activemuse5.github.io/privacy/">Privacy Policy</a> on the ActiveMuse Tools hub.</p></div>
+<div class="box"><h3>Terms</h3><p>These tools are provided free for general information and planning estimates. They are not professional electrical, engineering or financial advice, and we accept no liability for decisions made from them. Generator connection to a house, transfer switches and panel work should be done by licensed electricians, and generators must only be run outdoors away from the house because of carbon monoxide.</p></div>
+<div class="box"><h3>Affiliate Disclosure</h3><p>This site currently carries no affiliate links and earns no commission from anything linked here. If that changes, this disclosure will be updated before any affiliate link is added. Advertising, if shown, is served by Google AdSense.</p></div>
+<div class="box"><h3>Contact</h3><p>Questions, corrections or a calculator you would like added? Email <a href="mailto:janmeshverma6@gmail.com">janmeshverma6@gmail.com</a>.</p></div>
+</div></section></div>
+<footer><div class="wrap"><p><strong>Generator Calculators</strong> — free planning estimates, not professional advice.</p>
+<p>Revenue $0.00 · Traffic: no data yet · Monetization not active.</p></div></footer>
+<script>
+const $=id=>document.getElementById(id), num=id=>Math.max(0,parseFloat($(id).value)||0);
+const fmt=(v,d=2)=>v.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
+const money=v=>'$'+fmt(v);
+function calc(){
+ // T1
+ let run=0,surge=0;
+ for(let i=1;i<=5;i++){let r=num('t1-r'+i),s=num('t1-s'+i);run+=r;surge=Math.max(surge,s-r,0);}
+ let peak=run+surge, rec=run*(1+num('t1-head')/100);
+ $('t1-big').innerHTML=fmt(rec,0)+' <small>W</small>'; $('t1-run').textContent=fmt(run,0)+' W';
+ $('t1-peak').textContent=fmt(peak,0)+' W'; $('t1-start').textContent=fmt(peak,0)+' W';
+ $('t1-surge').textContent=fmt(surge,0)+' W';
+ // T2
+ let pf=Math.min(1,num('t2-pf')), kw=num('t2-kw'), kva=pf?kw/pf:0, volts=num('t2-volts');
+ $('t2-big').innerHTML=fmt(kva)+' <small>kVA</small>';
+ $('t2-amps').textContent=(volts&&pf)?fmt(kw*1000/(volts*pf))+' A':'—';
+ $('t2-watts').textContent=fmt(kw*1000,0)+' W'; $('t2-va').textContent=fmt(kva*1000,0)+' VA';
+ $('t2-amps1').textContent=volts?fmt(kw*1000/volts)+' A':'—';
+ // T3
+ let burn=num('t3-burn'), runtime=burn?num('t3-tank')/burn:0;
+ $('t3-big').innerHTML=fmt(runtime)+' <small>hours</small>';
+ $('t3-galday').textContent=fmt(burn*24)+' gal';
+ $('t3-costday').textContent=money(burn*24*num('t3-price'));
+ $('t3-costhour').textContent=money(burn*num('t3-price'));
+ $('t3-refills').textContent=runtime?fmt(24/runtime):'—';
+ // T4
+ let gal=num('t4-lb')/4.24, pburn=num('t4-burn'), prun=pburn?gal/pburn:0;
+ $('t4-big').innerHTML=fmt(prun)+' <small>hours</small>';
+ $('t4-gal').textContent=fmt(gal)+' gal'; $('t4-lbh').textContent=fmt(pburn*4.24)+' lb/h';
+ $('t4-15').textContent=pburn?fmt((15/4.24)/pburn)+' h':'—';
+ $('t4-tanks').textContent=prun?fmt(24/prun):'—';
+ // T5
+ let altf=Math.max(0,1-0.035*num('t5-alt')/1000), fuelf=num('t5-fuel');
+ let eff=num('t5-rated')*altf*fuelf;
+ $('t5-big').innerHTML=fmt(eff,0)+' <small>W</small>';
+ $('t5-loss').textContent=num('t5-rated')?fmt((1-altf*fuelf)*100,1)+'%':'—';
+ $('t5-lost').textContent=fmt(num('t5-rated')-eff,0)+' W';
+ $('t5-altf').textContent=fmt(altf,3); $('t5-fuelf').textContent=fmt(fuelf);
+ // T6
+ let load=num('t6-load'), gburn=num('t6-burn'), pbburn=gburn*120214/91452;
+ $('t6-big').innerHTML=(load?money(gburn*num('t6-gprice')/load):'—')+'<small>/kWh</small>';
+ $('t6-pburn').textContent=fmt(pbburn)+' gal/h';
+ $('t6-pkwh').textContent=load?money(pbburn*num('t6-pprice')/load)+'/kWh':'—';
+ $('t6-ghour').textContent=money(gburn*num('t6-gprice'));
+ $('t6-phour').textContent=money(pbburn*num('t6-pprice'));
+}
+document.querySelectorAll('input,select').forEach(e=>e.addEventListener('input',calc)); calc();
+</script></body></html>
